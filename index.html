@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vila Orgânica - Pousada</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container nav-wrapper">
+            <div class="logo">
+                <img src="img/logo.png" alt="Vila Orgânica">
+            </div>
+            
+            <button class="menu-toggle" id="mobile-menu">☰</button>
+            
+            <nav id="nav-menu">
+                <ul>
+                    <li><a href="#">Início</a></li>
+                    <li><a href="#">Sobre Nós</a></li>
+                    <li><a href="#">Experiências</a></li>
+                    <li><a href="#">Fotos</a></li>
+                </ul>
+            </nav>
+            <a href="#" class="btn-reserva">Reserve agora!</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <div class="hero-image">
+                <img src="img/Pousada.jpg" alt="Vista da Pousada">
+            </div>
+            <div class="hero-text">
+                <h2>Bem-vindo à Vila Orgânica.</h2>
+                <p>Deixe o relógio de lado e sinta o ritmo da serra. Aqui, o ar é puro, o tempo é seu e a natureza é a nossa anfitriã. Que os próximos dias sejam de silêncio regenerador.</p>
+                <p>Estamos muito felizes em ter você fazendo parte da nossa reserva.</p>
+            </div>
+        </section>
+
+        <section class="booking-bar">
+            <div class="input-group">
+                <label>Entrada</label>
+                <input type="date">
+            </div>
+            <div class="input-group">
+                <label>Saída</label>
+                <input type="date">
+            </div>
+            <div class="input-group">
+                <label>Adultos</label>
+                <select>
+                    <option>1</option>
+                    <option selected>2</option>
+                </select>
+            </div>
+            <div class="input-group">
+                <label>Crianças</label>
+                <select>
+                    <option>0</option>
+                    <option>1</option>
+                </select>
+            </div>
+            <button class="btn-calc">Calcular Valor <span>💰</span></button>
+        </section>
+
+        <section class="reviews">
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"Simplesmente inesquecível. Buscávamos um lugar para comemorar nosso aniversário longe do barulho e a Vila superou tudo."</p>
+                <strong>- Beatriz Cavalcanti</strong>
+            </div>
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"Se você precisa desconectar para se reconectar, este é o lugar. O conceito de slow travel é levado a sério aqui."</p>
+                <strong>- Ricardo Sampaio</strong>
+            </div>
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"Como arquiteto, fiquei impressionado com a estrutura sustentável. A experiência de horta é divina."</p>
+                <strong>- André Martins</strong>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
